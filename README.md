@@ -162,7 +162,7 @@ To eliminate the need for expensive DO sensors in deployment, the proposed metho
 
 $$y_{\text{DO}} = f_{\text{Model}}(\text{Temperature},\ \text{pH},\ \text{Turbidity})$$
 
-$$y_{\text{Phyto\&Zoo}} = g_{\text{Model}}(\text{Temperature},\ \text{pH},\ \text{TDS},\ \text{Turbidity},\ y_{\text{DO}})$$
+$$y_{\text{Phyto and Zoo}} = g_{\text{Model}}(\text{Temperature},\ \text{pH},\ \text{TDS},\ \text{Turbidity},\ y_{\text{DO}})$$
 
 ### 3.2 Evaluated Classifiers and Hyperparameter Search Spaces
 
